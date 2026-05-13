@@ -1,0 +1,5 @@
+Stock Investment Report
+------------------------
+AAPL - Quantity: 120, Investment: 21600
+
+Total Investment Value = 21600
